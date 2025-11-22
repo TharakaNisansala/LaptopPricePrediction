@@ -1,0 +1,125 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: #fff;
+    padding: 30px 10px;
+}
+
+/* Main wrapper */
+.wrapper {
+    max-width: 520px;
+    width: 100%;
+    background: #fff;
+    color: #000;
+    margin: 40px auto;
+    padding: 35px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.18);
+}
+
+/* Title */
+.wrapper .title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    color: #222;
+}
+
+/* Form */
+.wrapper .form {
+    width: 100%;
+}
+
+/* Form row */
+.inputfield {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label */
+.inputfield label {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* Input fields */
+.inputfield .input,
+.inputfield select {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.25s;
+}
+
+.inputfield .input:focus,
+.inputfield select:focus {
+    border-color: #000;
+}
+
+/* Checkbox group row */
+.check {
+    display: flex;
+    justify-content: space-between;
+    margin: 18px 0;
+}
+
+.check div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.check label {
+    font-size: 15px;
+    color: #333;
+}
+
+/* Dropdown select style */
+.custom_select select {
+    appearance: none;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Predict button */
+.btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #222;
+}
+
+/* Result text */
+.result p {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #007bff;
+}
